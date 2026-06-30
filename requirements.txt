@@ -1,0 +1,10 @@
+lightkurve
+astropy
+tensorflow
+scikit-learn
+plotly
+numpy
+pandas
+matplotlib
+seaborn
+scipy
